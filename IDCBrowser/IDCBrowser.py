@@ -343,7 +343,7 @@ class IDCBrowserWidget(ScriptedLoadableModuleWidget):
     # Connect signals
     self.showBrowserButton.connect('clicked(bool)', self.onShowBrowserButton)
     self.unifiedSearchSelector.connect('textChanged(QString)', self.onUnifiedSearchTextChanged)
-    self.collectionSelector.connect('currentIndexChanged(QString)', self.collectionSelected)
+    self.collectionSelector.connect('currentTextChanged(QString)', self.collectionSelected)
     self.patientsTableWidget.connect('itemSelectionChanged()', self.patientsTableSelectionChanged)
     self.studiesTableWidget.connect('itemSelectionChanged()', self.studiesTableSelectionChanged)
     self.seriesTableWidget.connect('itemSelectionChanged()', self.seriesSelected)
